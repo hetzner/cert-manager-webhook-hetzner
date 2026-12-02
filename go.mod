@@ -6,7 +6,7 @@ toolchain go1.27.4
 
 require (
 	github.com/cert-manager/cert-manager v1.21.3
-	github.com/hetznercloud/hcloud-go/v2 v2.53.0
+	github.com/hetznercloud/hcloud-go/v2 v2.54.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/net v0.63.0
