@@ -1,7 +1,6 @@
 package hetzner
 
 import (
-	"context"
 	"errors"
 	"fmt"
 	"log/slog"
@@ -69,7 +68,7 @@ func (c *Solver) Initialize(kubeClientConfig *rest.Config, _ <-chan struct{}) er
 // cert-manager itself will later perform a self check to ensure that the solver has
 // correctly configured the DNS provider.
 func (c *Solver) Present(ch *v1alpha1.ChallengeRequest) error {
-	ctx := context.Background()
+	ctx := ch.Context()
 
 	logger := c.logger.With(
 		"dns-name", ch.DNSName,
@@ -128,7 +127,7 @@ func (c *Solver) Present(ch *v1alpha1.ChallengeRequest) error {
 // provided on the ChallengeRequest should be cleaned up. This is in order to facilitate
 // multiple DNS validations for the same domain concurrently.
 func (c *Solver) CleanUp(ch *v1alpha1.ChallengeRequest) error {
-	ctx := context.Background()
+	ctx := ch.Context()
 
 	logger := c.logger.With(
 		"dns-name", ch.DNSName,
