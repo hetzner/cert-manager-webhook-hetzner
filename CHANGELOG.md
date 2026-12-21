@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.10.0](https://github.com/hetzner/cert-manager-webhook-hetzner/releases/tag/v0.10.0)
+
+[Compare to previous version](https://github.com/hetzner/cert-manager-webhook-hetzner/compare/v0.9.1...v0.10.0)
+
+### Features
+
+- support cert-manager 1.22 ([d189f44](https://github.com/hetzner/cert-manager-webhook-hetzner/commit/d189f44e04764a638d0539076430b214b3d07ac4))
+- support Kubernetes 1.37 ([d189f44](https://github.com/hetzner/cert-manager-webhook-hetzner/commit/d189f44e04764a638d0539076430b214b3d07ac4))
+
 ## [v0.9.1](https://github.com/hetzner/cert-manager-webhook-hetzner/releases/tag/v0.9.1)
 
 [Compare to previous version](https://github.com/hetzner/cert-manager-webhook-hetzner/compare/v0.9.0...v0.9.1)
