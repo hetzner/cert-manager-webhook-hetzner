@@ -42,7 +42,7 @@ repos:
         description: Update Helm docs
         language: golang
         additional_dependencies:
-          - github.com/norwoodj/helm-docs/cmd/helm-docs@v1.16.0
+          - github.com/norwoodj/helm-docs/cmd/helm-docs@v1.16.1
         entry: helm-docs
         pass_filenames: false
         always_run: true
