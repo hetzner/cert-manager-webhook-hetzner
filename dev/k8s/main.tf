@@ -269,7 +269,7 @@ resource "kubernetes_deployment_v1" "unbound" {
 
         container {
           name  = "unbound"
-          image = "ghcr.io/crazy-max/unbound:1.26.1"
+          image = "ghcr.io/crazy-max/unbound:1.26.3"
 
           port {
             name           = "dns"
